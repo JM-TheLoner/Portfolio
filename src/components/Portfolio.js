@@ -4,6 +4,7 @@ import { useEffect, useContext } from 'react'
 import DataContext from '../context/Datacontext'
 import defaultImage from '../Assets/Images/image.png'
 import githubImage from '../Assets/Images/GitHub-Logo.png'
+import opalconImage from '../Assets/Images/opalconSiteImage.png'
 // import whoosh1 from '../Assets/Audio/hidden-blade-draw.mp3'
 // import whoosh2 from '../Assets/Audio/hidden-blade-retract.mp3'
 
@@ -21,9 +22,9 @@ const Portfolio = () => {
   // }
 
   let projectList = [
-    {key:'0', projectImg: githubImage, projectName:"Explore My GitHub Profile", projectLink:"https://github.com/JM-TheLoner", projectDescription:"Browse my repositories, code, and experiments.", projectComponents:["React", "HTML", "CSS", "JavaScript"]}, 
-    {key:'1', projectImg:"", projectName:"Opalcon", projectLink:"https://github.com/JM-TheLoner", projectDescription:"A website for a branding service", projectComponents:["Node", "MongoDB", "Express", "JavaScript"]}, 
-    {key:'2', projectImg:"", projectName:"Afri-Pulse", projectLink:"https://github.com/JM-TheLoner", projectDescription:"A blood drive website for people or hospitals looking to donate or recieve", projectComponents:["React", "HTML", "CSS", "JavaScript"]},
+    {key:'0', projectImg: githubImage, projectName:"Explore My GitHub Profile", projectLink:"https://github.com/JM-TheLoner", projectDescription:"Browse my repositories, code, and experiments."},
+    {key:'1', projectImg: opalconImage, projectName:"Opalcon Branding", projectLink:"https://opalcon-branding.onrender.com/", projectDescription:"A website for a branding service"},
+    {key:'2', projectImg:"", projectName:"Afri-Pulse", projectLink:"https://github.com/JM-TheLoner", projectDescription:"A blood drive website for people or hospitals looking to donate or recieve"},
     ]
 
   useEffect(()=>{

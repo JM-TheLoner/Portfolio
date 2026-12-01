@@ -340,7 +340,7 @@ body::-webkit-scrollbar {
     min-width: 280px;
 }
 .backer{
-    width: 385px;
+    width: 385px; 
     height: 430px;
     background: linear-gradient(25deg, #df52ffcd 0%, #8548ffca 50%, #6e26ffc9 100%);
     border: 2px solid rgba(243, 243, 243, 0.861);
