@@ -23,7 +23,7 @@ const Portfolio = () => {
 
   let projectList = [
     {key:'0', projectImg: githubImage, projectName:"Explore My GitHub Profile", projectLink:"https://github.com/JM-TheLoner", projectDescription:"Browse my repositories, code, and experiments."},
-    {key:'1', projectImg: opalconImage, projectName:"Opalcon Branding", projectLink:"https://opalcon-branding.onrender.com/", projectDescription:"A website for a branding service"},
+    {key:'1', projectImg: opalconImage, projectName:"Opalcon Branding", projectLink:"https://opalcon-branding.onrender.com/", projectDescription:"A responsive branding website concept featuring an interactive and dynamic user interface."},
     {key:'2', projectImg:"", projectName:"Afri-Pulse", projectLink:"https://github.com/JM-TheLoner", projectDescription:"A blood drive website for people or hospitals looking to donate or recieve"},
     ]
 
